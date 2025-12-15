@@ -1,0 +1,1 @@
+The recipes and images along with the data are taken from a recipes website, and this project is made following the instructions of the Odin Project website.
